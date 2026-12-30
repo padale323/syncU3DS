@@ -25,7 +25,6 @@ syncU3DS is an experimental homebrew project focused on moving compatible save d
 | Aroma automatic-sync plugin | Requirements documented; no completed WUPS plugin yet. |
 | DS and 3Dii U Builder support | Per-title research and adapter work planned. |
 
-See [roadmap.md](roadmap.md) for the dependency-ordered implementation plan and completion criteria.
 
 ## Roadmap overview
 
@@ -41,7 +40,7 @@ The project is being developed in dependency order:
 8. Add per-title DS and 3Dii U Builder compatibility profiles.
 9. Run end-to-end compatibility and recovery testing before publishing a supported release.
 
-Some format-adapter work can proceed independently after the shared profile and storage interfaces are stable. A feature is not considered supported just because its code or a synthetic test exists; it must pass the acceptance criteria in [roadmap.md](roadmap.md).
+Some format-adapter work can proceed independently after the shared profile and storage interfaces are stable. A feature is not considered supported just because its code or a synthetic test exists.
 
 ## Design goals
 
@@ -94,7 +93,6 @@ syncU3DS/
 │   └── test_*.py           Host-side unit tests
 ├── wiiu/                   Wii U Aroma application source
 ├── build-wiiu.sh           Wii U build helper
-├── roadmap.md              Full dependency-ordered implementation roadmap
 └── README.md               Project overview and setup guide
 ```
 
@@ -184,7 +182,7 @@ This script is **not** the planned native 3DS application. See [3ds-native/READM
 - Automatic restore must stop if a conflict exists or the application cannot verify that the title's save is no longer in use.
 - Keep independent backups outside syncU3DS when testing an adapter or restore path.
 
-For adapter qualification requirements, see [docs/FORMAT_ADAPTERS.md](docs/FORMAT_ADAPTERS.md), [docs/SYNC_AND_HISTORY.md](docs/SYNC_AND_HISTORY.md), and [roadmap.md](roadmap.md).
+For adapter qualification requirements, see [docs/FORMAT_ADAPTERS.md](docs/FORMAT_ADAPTERS.md), [docs/SYNC_AND_HISTORY.md](docs/SYNC_AND_HISTORY.md).
 
 ## Contributing
 
