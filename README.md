@@ -4,7 +4,7 @@
 
 syncU3DS is an experimental homebrew project focused on moving compatible save data between Wii U and Nintendo 3DS systems. Its long-term goal is to let supported games share progress while preserving each console's native save data and keeping recoverable versions of every change.
 
-> [!ACKNOWLODGEMNTS]
+> [ℹ️ ACKNOWLODGEMNTS]
 > **This project is made with AI and "vibe coded" for myself --- being that it has not been reviewed. Use at your own risk. I uploaded this as a reference if anyone ever wants to make a proper version or for people desperate. I am not accountable for any damage to saves caused by this.
 
 > [!WARNING]
